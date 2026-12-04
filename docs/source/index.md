@@ -41,6 +41,21 @@ scales, quants, W_dq = nvfp4_optimal(W_blocked, dim=-1, return_dequant=True)
 metrics = compute_metrics(W, W_dq.reshape(M, K), X)
 ```
 
+## Citing
+
+If you use Qwantize in your research, please cite it as:
+
+```bibtex
+@misc{ghriss2026qwantize,
+  title        = {Qwantize: Optimal Quantization Methods for Block-Scaled Formats},
+  author       = {Ghriss, Ayoub},
+  year         = {2026},
+  howpublished = {\url{https://github.com/ayghri/qwantize}}
+}
+```
+
+The author's family name is **Ghriss**; `ayghri` is a GitHub username, not an author name.
+
 ```{toctree}
 :maxdepth: 2
 :caption: Methods
