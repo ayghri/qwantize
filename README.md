@@ -94,6 +94,24 @@ pip install -r docs/requirements.txt
 cd docs && make html
 ```
 
+## Citation
+
+If you use Qwantize in your research, please cite it as:
+
+> Ayoub Ghriss. *Qwantize: Optimal Quantization Methods for Block-Scaled Formats*. 2026. https://github.com/ayghri/qwantize
+
+```bibtex
+@software{ghriss2026qwantize,
+  author  = {Ghriss, Ayoub},
+  title   = {{Qwantize}: Optimal Quantization Methods for Block-Scaled Formats},
+  year    = {2026},
+  version = {0.1.3},
+  url     = {https://github.com/ayghri/qwantize}
+}
+```
+
+Please note that the author's surname is **Ghriss** (first name Ayoub). `ayghri` is a GitHub username, not an author name.
+
 ## Contact
 
 - **Author**: Ayoub Ghriss, [research@ayghri.me](mailto:research@ayghri.me)
