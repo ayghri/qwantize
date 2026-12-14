@@ -330,11 +330,15 @@ def fp4_unpack(input_data: torch.Tensor) -> torch.Tensor:
     n_bytes = input_data.numel()
     assert n_bytes % 4 == 0, "Input size must be a multiple of 4 bytes"
 
-    output_data = torch.empty(n_bytes * 2, dtype=torch.int8, device=input_data.device)
+    output_data = torch.empty(
+        n_bytes * 2, dtype=torch.int8, device=input_data.device
+    )
 
     BLOCK_SIZE = 256
     n_int32 = n_bytes // 4
     grid = ((n_int32 + BLOCK_SIZE - 1) // BLOCK_SIZE,)
-    fp4_decode_kernel[grid](input_data, output_data, n_bytes, BLOCK_SIZE=BLOCK_SIZE) #type : ignore
+    fp4_decode_kernel[grid](
+        input_data, output_data, n_bytes, BLOCK_SIZE=BLOCK_SIZE
+    )  # type : ignore
 
     return output_data

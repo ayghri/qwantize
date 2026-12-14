@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Qwantize: Optimal Quantization Methods for Block-Scaled Formats"
+type: software
+authors:
+  - family-names: Ghriss
+    given-names: Ayoub
+    email: research@ayghri.me
+repository-code: "https://github.com/ayghri/qwantize"
+url: "https://qwantize.readthedocs.io/"
+keywords:
+  - quantization
+  - NVFP4
+  - MXFP4
+  - block-scaled formats
